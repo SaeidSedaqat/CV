@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Developer Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER / ABOUT ME ===================== -->
+  <header class="about">
+    <div class="container">
+      <!-- EDIT HERE: your name and role -->
+      <h1 class="name">Your Name</h1>
+      <p class="role">Game Developer</p>
+
+      <!-- EDIT HERE: your short introduction -->
+      <p class="intro">
+        I'm a solo game developer who builds fun, lightweight browser games.
+        I enjoy designing gameplay systems, polishing game feel, and shipping
+        playable experiences that reach players quickly.
+      </p>
+    </div>
+  </header>
+
+  <!-- ===================== GAMES SECTION ===================== -->
+  <main class="container">
+    <section id="games-section">
+      <h2 class="section-title">Games</h2>
+      <!-- Game cards are generated automatically by script.js from the "games" array -->
+      <div id="games-grid" class="games-grid"></div>
+    </section>
+
+    <!-- ===================== GAME VIEW (IFRAME) ===================== -->
+    <!-- Hidden by default. Shown when a game card is clicked. -->
+    <section id="game-view" class="game-view hidden">
+      <div class="game-view-header">
+        <h2 id="game-view-title">Game Title</h2>
+        <button id="close-game-btn" class="close-btn">✕ Close</button>
+      </div>
+      <div class="iframe-wrapper">
+        <iframe id="game-iframe" src="" title="Game" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== CV SECTION ===================== -->
+  <section class="cv-section container">
+    <h2 class="section-title">CV</h2>
+    <!-- EDIT HERE if you rename/move your CV file -->
+    <a class="cv-btn" href="CV.pdf" download>Download CV</a>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <footer class="contact container">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-links">
+      <!-- EDIT HERE: replace with your real contact links -->
+      <a href="mailto:your.email@example.com" target="_blank" rel="noopener">Email</a>
+      <a href="https://instagram.com/yourusername" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://t.me/yourusername" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="footer-note">&copy; 2026 Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
